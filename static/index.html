@@ -1,0 +1,673 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>법무법인 문평 | 고객을 위한 최선의 법률서비스</title>
+  <meta name="description" content="법무법인 문평 — 부장 검사·판사 출신 변호사들이 모여 설립한 법무법인. 기업범죄, 형사, 민사, 이혼·가사, 상속, 조세 분야 전문." />
+  <link rel="stylesheet" href="style.css?v=2" />
+</head>
+<body>
+
+  <!-- ===== NAVIGATION ===== -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo-wrap">
+        <span class="logo-hanja">炆坪</span>
+        <span class="logo-name">법무법인 문평</span>
+      </a>
+      <ul class="nav-menu">
+        <li><a href="#about">법무법인 문평</a></li>
+        <li><a href="members.html">구성원 소개</a></li>
+        <li><a href="news.html">주요 수행 사건</a></li>
+        <li><a href="#contact">찾아오시는 길</a></li>
+        <li><a href="#branch">분사무소</a></li>
+        <li><a href="#consult" class="nav-blue">상담신청</a></li>
+        <li><a href="#youtube" class="nav-red" style="display:inline-flex;align-items:center;gap:5px;"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>유튜브</a></li>
+      </ul>
+      <button class="nav-toggle" id="navToggle" aria-label="메뉴">&#9776;</button>
+    </div>
+    <ul class="nav-mobile" id="navMobile">
+      <li><a href="#about">법무법인 문평</a></li>
+      <li><a href="members.html">구성원 소개</a></li>
+      <li><a href="news.html">주요 수행 사건</a></li>
+      <li><a href="#contact">찾아오시는 길</a></li>
+      <li><a href="#branch">분사무소</a></li>
+      <li><a href="#consult">상담신청</a></li>
+      <li><a href="#youtube">유튜브</a></li>
+    </ul>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section id="hero">
+    <div class="hero-bg-line"></div>
+    <div class="hero-overlay"></div>
+    <!--
+      ★ 사무실 사진 추가 방법:
+      1. images/ 폴더를 만들고 office.jpg 파일을 넣으세요
+      2. style.css에서 #hero { background-image: url('images/office.jpg'); } 로 수정하세요
+    -->
+    <div class="hero-content">
+      <span class="hero-eyebrow hero-animate hero-animate-1">Law Firm Moonpyung</span>
+      <h1 class="hero-animate hero-animate-2">의뢰인의 권리를<br/>끝까지 지켜드립니다</h1>
+      <p class="hero-animate hero-animate-3">부장 검사·판사 출신 변호사들이 한 뜻으로 설립한 법무법인 문평<br/>최선의 법률서비스로 최상의 결과를 안겨드립니다</p>
+      <div class="hero-cta-group hero-animate hero-animate-4">
+        <a href="#consult" class="btn-primary">법률 상담 문의</a>
+        <a href="members.html" class="btn-outline-white">변호사 소개</a>
+        <a href="#cases" class="btn-outline-white">주요 사건 보기</a>
+        <a href="#youtube" class="btn-outline-white" style="display:inline-flex;align-items:center;gap:6px;background:#fff;color:#e00;border-color:#fff;">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+          유튜브 보기
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== STATS BAR ===== -->
+  <section id="stats">
+    <div class="stats-inner">
+      <div class="stat-item">
+        <span class="stat-number">2017</span>
+        <span class="stat-label">설립연도</span>
+      </div>
+<div class="stat-item">
+        <span class="stat-number">50<span style="font-size:0.5em">년+</span></span>
+        <span class="stat-label">검사·판사 경력</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-number">2000<span style="font-size:0.5em">건+</span></span>
+        <span class="stat-label">수행 사건</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-number">24<span style="font-size:0.5em">시간</span></span>
+        <span class="stat-label">상담</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <!-- ===== ABOUT ===== -->
+  <section id="about">
+
+    <!-- 1. 인트로 tagline -->
+    <div class="about-lead">
+      <p class="section-tag">About Us</p>
+      <h2>의뢰인 곁에서,<br/>처음부터 끝까지.</h2>
+      <p>법무법인 문평은 검찰·법원 최전선의 경험을 가진 변호사들이 직접 설립하고, 직접 뛰는 로펌입니다.</p>
+    </div>
+
+    <!-- 2. 직접 책임 (다크 배너) -->
+    <div class="about-dark-banner" style="background-image:url('images/bg-dark-banner.jpg')">
+      <div class="about-dark-overlay">
+        <span class="about-kicker" style="color:var(--gold2);">문평의 약속</span>
+        <h3>문평은 다릅니다.</h3>
+        <p>대형 로펌에서는 파트너 변호사가 사건을 수임한 뒤,<br/>실무는 경험이 부족한 소속 변호사에게 넘겨지는 경우가 많습니다.<br/>문평은 사건을 맡은 변호사가 상담부터 최종 결과까지, <strong>처음과 끝을 직접 책임집니다.</strong></p>
+      </div>
+    </div>
+
+    <!-- 3. 부장검사·판사 출신 (이미지 왼쪽) -->
+    <div class="about-row">
+      <div class="about-row-img">
+        <img src="images/about-justice.jpg" alt="법과 정의" />
+      </div>
+      <div class="about-row-text">
+        <span class="about-kicker">부장검사·부장판사 출신 변호사</span>
+        <h3>어떤 대형 로펌도<br/>대신할 수 없는 경험</h3>
+        <p>법무법인 문평은 부장검사·부장판사 출신 변호사들이 직접 설립한 로펌입니다. 수십 년간 검찰과 법원의 최전선에서 쌓은 실전 경험은, 어떤 대형 로펌도 대신할 수 없는 문평만의 강점입니다.</p>
+        <div class="about-stat-inline">
+          <span class="about-stat-num">50<em>년+</em></span>
+          <span class="about-stat-label">소속 변호사 검사·판사 경력 합산</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- 4. 분야별 전문가 (이미지 오른쪽) -->
+    <div class="about-row">
+      <div class="about-row-img">
+        <img src="images/about-writing.jpg" alt="전문 법률 서비스" />
+      </div>
+      <div class="about-row-text" style="border-top: 1px solid rgba(180,150,80,0.45);">
+        <span class="about-kicker">분야별 전문가 체계</span>
+        <h3>어떤 사건이든<br/>가장 적합한 전문가가 움직입니다</h3>
+        <p>형사·기업범죄부터 조세·금융, 기업 자문, 민사, 이혼·가사, 상속까지 —<br/>각 분야 전문 변호사가 의뢰인의 사건을 직접 맡습니다. 문평에는 어떤 사안에도 대응할 수 있는 전문가가 갖춰져 있습니다.</p>
+        <a href="members.html" class="btn-outline-navy" style="margin-top:8px;">구성원 소개 보기</a>
+      </div>
+    </div>
+
+    <!-- 5. 실전 법정 경험 (이미지 오른쪽) -->
+    <div class="about-row about-row-reverse">
+      <div class="about-row-text" style="border-top: 1px solid rgba(180,150,80,0.45);">
+        <span class="about-kicker">실전 법정 경험</span>
+        <h3>변호도 해본 사람이 압니다</h3>
+        <p style="font-size:17px;">문평의 변호사들은 법정 반대편에 서본 사람들입니다.<br/>
+        기업범죄·탈세·횡령·배임·주가조작 등 금융조세조사부터<br/>부정부패·마약·도박·대규모 사기 등 특별수사까지 직접 지휘한 부장검사,<br/>
+        이혼·상속·금융거래·부동산·손해배상 등 수백 건의 민사 분쟁을 직접 판결한 부장판사.<br/><br/>
+        기소하고, 판결해본 사람만이 아는 수사의 빈틈과 재판의 흐름. 문평은 그 경험을 의뢰인의 편에서 씁니다.</p>
+      </div>
+      <div class="about-row-img">
+        <img src="images/about-courtroom.jpg" alt="법정 경험" />
+      </div>
+    </div>
+
+    <!-- 6. 수행 실적 + 전국 대응 -->
+    <div class="about-bottom-stats">
+      <div class="about-bottom-stat">
+        <span class="about-stat-num">2,000<em>건+</em></span>
+        <span class="about-stat-label">누적 수행 사건</span>
+        <p>설립 이래 2,000건 이상의 형사·민사·가사·조세 사건을 수행하며<br/>검증된 결과를 쌓아왔습니다.</p>
+      </div>
+      <div class="about-bottom-divider"></div>
+      <div class="about-bottom-stat">
+        <span class="about-stat-num">전국<em>대응</em></span>
+        <span class="about-stat-label">서울 변호사 · 전국 직접 출장</span>
+        <p>서울에 본·분사무소를 두고 있으나 서울뿐만 아니라<br/>제주도를 포함한 전국 모든 사건을 맡으며,<br/>담당 변호사가 경찰서·검찰청·법원에 직접 출석합니다.<br/>사건을 맡기만 하는 것이 아닌, 현장에서 직접 뛰는 변호사입니다.</p>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- ===== PRACTICE AREAS ===== -->
+  <section id="practice" class="section-wrap">
+    <div class="section-inner">
+      <div class="section-header">
+        <div class="section-divider-line"><span>Law Firm Moonpyung</span></div>
+        <h2 class="section-title">업무 분야</h2>
+        <div class="gold-bar"></div>
+        <p class="section-desc" style="margin-top:16px;">검사·판사 출신의 풍부한 경험을 바탕으로 다양한 법률 분야에서 최선의 결과를 제공합니다</p>
+      </div>
+      <div class="practice-grid">
+        <div class="practice-card">
+          <div class="practice-img-inner" style="background-image:url('images/practice-criminal.jpg')"></div>
+          <div class="practice-card-content">
+            <div class="practice-gold-bar"></div>
+            <h3>형사 · 기업범죄</h3>
+            <p>업무상횡령·배임, 뇌물, 특경가법 위반, 사기, 공정거래 위반 등 형사사건 전반.</p>
+          </div>
+        </div>
+        <div class="practice-card">
+          <div class="practice-img-inner" style="background-image:url('images/practice-tax.jpg')"></div>
+          <div class="practice-card-content">
+            <div class="practice-gold-bar"></div>
+            <h3>조세 · 금융</h3>
+            <p>조세포탈, 국세·관세, 금융범죄, 보험해상, 국외재산도피 등 복잡한 조세·금융 분야 사건 처리.</p>
+          </div>
+        </div>
+        <div class="practice-card">
+          <div class="practice-img-inner" style="background-image:url('images/practice-corporate.jpg')"></div>
+          <div class="practice-card-content">
+            <div class="practice-gold-bar"></div>
+            <h3>기업 자문 · M&amp;A</h3>
+            <p>기업 법률 자문, 계약서 검토, 지적재산권, 영업비밀, 공정거래 등 기업 관련 전반적인 법무 서비스.</p>
+          </div>
+        </div>
+        <div class="practice-card">
+          <div class="practice-img-inner" style="background-image:url('images/about-writing.jpg')"></div>
+          <div class="practice-card-content">
+            <div class="practice-gold-bar"></div>
+            <h3>민사 · 손해배상</h3>
+            <p>손해배상 청구, 채권·채무, 계약 분쟁, 부동산 소송 등 민사 전반에 걸친 소송 및 자문.</p>
+          </div>
+        </div>
+        <div class="practice-card">
+          <div class="practice-img-inner" style="background-image:url('images/practice-family.jpg')"></div>
+          <div class="practice-card-content">
+            <div class="practice-gold-bar"></div>
+            <h3>이혼 · 가사</h3>
+            <p>이혼소송, 재산분할, 위자료, 양육권·양육비, 친권 등 가사 분야 전반. 이혼전문 변호사 보유.</p>
+          </div>
+        </div>
+        <div class="practice-card">
+          <div class="practice-img-inner" style="background-image:url('images/practice-inheritance.jpg')"></div>
+          <div class="practice-card-content">
+            <div class="practice-gold-bar"></div>
+            <h3>상속 · 유언</h3>
+            <p>상속재산 분쟁, 유언장 작성, 유류분 청구, 상속포기·한정승인, 성년후견 등 상속 관련 전반.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== MEMBERS PREVIEW ===== -->
+  <section id="members-preview" class="section-wrap-light">
+    <div class="section-inner">
+      <div class="section-header">
+        <span class="section-tag">Our Attorneys</span>
+        <h2 class="section-title">구성원 소개</h2>
+        <div class="gold-bar"></div>
+      </div>
+      <div class="members-slider-wrap">
+        <button class="members-arrow members-prev" id="membersPrev">&#8592;</button>
+        <div class="members-grid" id="membersGrid">
+
+        <a href="members.html#kim" class="member-card">
+          <div class="member-photo-placeholder" style="padding:0;overflow:hidden;">
+            <img src="김기현.avif" alt="김기현 대표 변호사" style="width:100%;height:100%;object-fit:cover;object-position:top;" />
+          </div>
+          <div class="member-info">
+            <p class="member-name">김기현</p>
+            <p class="member-role">대표 변호사</p>
+            <p class="member-former">前 부장검사</p>
+          </div>
+        </a>
+
+        <a href="members.html#ahn" class="member-card">
+          <div class="member-photo-placeholder" style="padding:0;overflow:hidden;">
+            <img src="안상원.avif" alt="안상원 대표 변호사" style="width:100%;height:100%;object-fit:cover;object-position:top;" />
+          </div>
+          <div class="member-info">
+            <p class="member-name">안상원</p>
+            <p class="member-role">대표 변호사</p>
+            <p class="member-former">前 부장판사</p>
+          </div>
+        </a>
+
+        <a href="members.html#park" class="member-card">
+          <div class="member-photo-placeholder" style="padding:0;overflow:hidden;">
+            <img src="박기성.avif" alt="박기성 대표 변호사" style="width:100%;height:100%;object-fit:cover;object-position:top;" />
+          </div>
+          <div class="member-info">
+            <p class="member-name">박기성</p>
+            <p class="member-role">대표 변호사</p>
+          </div>
+        </a>
+
+
+        <a href="members.html#jeon" class="member-card">
+          <div class="member-photo-placeholder" style="padding:0;overflow:hidden;">
+            <img src="전병주.avif" alt="전병주 대표 변호사" style="width:100%;height:100%;object-fit:cover;object-position:top;" />
+          </div>
+          <div class="member-info">
+            <p class="member-name">전병주</p>
+            <p class="member-role">대표 변호사</p>
+            <p class="member-former">前 부부장검사</p>
+          </div>
+        </a>
+
+        <a href="members.html#ji" class="member-card">
+          <div class="member-photo-placeholder" style="padding:0;overflow:hidden;">
+            <img src="지민호.avif" alt="지민호 변호사" style="width:100%;height:100%;object-fit:cover;object-position:top;" />
+          </div>
+          <div class="member-info">
+            <p class="member-name">지민호</p>
+            <p class="member-role">변호사</p>
+          </div>
+        </a>
+
+        <a href="members.html#lee-yj" class="member-card">
+          <div class="member-photo-placeholder" style="padding:0;overflow:hidden;">
+            <img src="이용지.avif" alt="이용지 변호사" style="width:100%;height:100%;object-fit:cover;object-position:top;" />
+          </div>
+          <div class="member-info">
+            <p class="member-name">이용지</p>
+            <p class="member-role">변호사</p>
+          </div>
+        </a>
+
+        </div>
+        <button class="members-arrow members-next" id="membersNext">&#8594;</button>
+      </div>
+      <div class="members-btn-wrap">
+        <a href="members.html" class="btn-outline-navy">모든 구성원 보기 →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CASES SLIDER ===== -->
+  <section id="cases">
+    <div class="section-inner" style="max-width:1200px;margin:0 auto;">
+      <div class="section-header">
+        <div class="section-divider-line"><span>Case Results</span></div>
+        <h2 class="section-title">주요 수행 사건</h2>
+        <div class="gold-bar"></div>
+      </div>
+      <div class="slider-outer">
+        <div class="slider-track">
+          <div class="slides-container" id="slidesContainer">
+
+            <div class="slide">
+              <span class="slide-category">특경가법위반(횡령)</span>
+              <h3>특경가법위반(횡령) — 40억 원대 구속기소 → 집행유예</h3>
+              <p>40억원대 횡령, 3억원대 배임수재 등으로 구속 기소된 사건에서, 계좌분석으로 횡령금액을 9억 원으로 축소하고 정상관계를 부각하여 보석결정과 집행유예 판결을 이끌어 냈습니다.</p>
+              <a href="case.html?id=case-02" class="slide-cta">자세히 보기 →</a>
+            </div>
+
+            <div class="slide">
+              <span class="slide-category">특경가법위반(횡령)</span>
+              <h3>800만 달러(약 110억 원) 횡령 무혐의</h3>
+              <p>중국계 회사로부터 고소된 800만 달러 상당 업무상횡령 혐의에서, 계좌내역 분석을 통해 회사를 위한 목적으로 사용하였음을 밝혀내 불기소(무혐의) 결정을 이끌어 냈습니다.</p>
+              <a href="case.html?id=case-11" class="slide-cta">자세히 보기 →</a>
+            </div>
+
+            <div class="slide">
+              <span class="slide-category">특가법위반(조세)</span>
+              <h3>재벌 회장 40억 원대 조세포탈 무혐의</h3>
+              <p>국내 굴지 재벌 회장의 조세포탈 고발사건에서, 단순 차명계좌 이용은 사기 기타 부정행위에 해당하지 않는다는 법리논쟁 끝에 불기소(무혐의) 결정. 포탈세액의 2~5배 벌금이 필수병과되는 중대사건에서의 무혐의 결정.</p>
+              <a href="case.html?id=case-12" class="slide-cta">자세히 보기 →</a>
+            </div>
+
+            <div class="slide">
+              <span class="slide-category">특경가법위반(사기)</span>
+              <h3>25억 원 사기사건 — 징역 7년 실형·법정구속</h3>
+              <p>내연남이 25억여 원을 편취한 사건의 고소대리. 계좌거래내역 분석으로 돈의 흐름을 규명하고 의뢰인의 안타까운 사정을 호소하여 불구속 기소된 피고인에게 징역 7년 실형과 법정구속을 이끌어 냈습니다.</p>
+              <a href="case.html?id=case-06" class="slide-cta">자세히 보기 →</a>
+            </div>
+
+            <div class="slide">
+              <span class="slide-category">주식소유권확인</span>
+              <h3>수백억 골프장 지분 — 1심 패소 뒤집고 항소심 승소</h3>
+              <p>수백억 원 골프장 지분 관련 1심 패소 사건 항소심에서, 국내 최대 로펌을 상대로 추가 증거자료를 제출하여 원심을 뒤집고 원고 청구 전부기각 판결을 이끌어 냈습니다.</p>
+              <a href="case.html?id=case-13" class="slide-cta">자세히 보기 →</a>
+            </div>
+
+            <div class="slide">
+              <span class="slide-category">손해배상</span>
+              <h3>150억 원 손해배상 청구 전부 기각</h3>
+              <p>과천지식정보타운 개발 관련 150억 원 손해배상 청구 사건에서, 컨소시엄 구성에 대한 합의가 없었음을 입증하여 원고 청구 전부 기각 판결을 이끌어 냈습니다.</p>
+              <a href="case.html?id=case-17" class="slide-cta">자세히 보기 →</a>
+            </div>
+
+            <div class="slide">
+              <span class="slide-category">공무집행방해</span>
+              <h3>동종 전과 있는 시각장애인 — 벌금형</h3>
+              <p>이미 집행유예 전력이 있는 시각장애인 안마사들의 공무집행방해 사건에서, 시각장애인의 애환과 과잉수사의 위험성을 부각시키며 감성적 변론을 펼쳐 의뢰인 모두에 대해 벌금형 선고를 이끌어 냈습니다.</p>
+              <a href="case.html?id=case-01" class="slide-cta">자세히 보기 →</a>
+            </div>
+
+            <div class="slide">
+              <span class="slide-category">준강간</span>
+              <h3>거짓말탐지기 불리한 결과에도 불구 무혐의</h3>
+              <p>거짓말탐지기 검사에서 의뢰인에게 불리한 결과가 나온 상황에서도, 휴대폰 통화내용 파일 발견으로 피해자 진술의 신빙성을 탄핵하여 불송치(무혐의) 결정을 이끌어 냈습니다.</p>
+              <a href="case.html?id=case-19" class="slide-cta">자세히 보기 →</a>
+            </div>
+
+          </div>
+        </div>
+        <div class="slider-nav">
+          <button class="slider-btn" id="prevBtn" aria-label="이전">&#10094;</button>
+          <div class="slider-dots" id="sliderDots"></div>
+          <button class="slider-btn" id="nextBtn" aria-label="다음">&#10095;</button>
+        </div>
+      </div>
+      <div class="cases-more">
+        <a href="news.html" class="btn-gold-outline">모든 주요 사건 보기 →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== YOUTUBE ===== -->
+  <section class="yt-section" id="youtube">
+    <div class="yt-inner">
+      <div class="yt-text">
+        <span class="section-tag" style="color:var(--gold);">YouTube</span>
+        <h2 class="yt-title">사건, 영상으로 직접 확인하세요</h2>
+        <p class="yt-desc">
+          문평은 수임에 그치지 않습니다.<br/>
+          직접 수행한 사건들을 누구나 이해할 수 있는 언어로 풀어<br/>
+          유튜브 영상으로 공개합니다.<br/><br/>
+          어떻게 변론했는지, 어떤 전략으로 결과를 이끌어 냈는지—<br/>
+          의뢰를 결정하기 전, 먼저 확인해보십시오.
+        </p>
+        <a href="https://www.youtube.com/@%EB%B2%95%EB%AC%B4%EB%B2%95%EC%9D%B8%EB%AC%B8%ED%8F%89"
+           target="_blank" rel="noopener noreferrer" class="yt-btn">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+          </svg>
+          유튜브 채널 바로가기
+        </a>
+      </div>
+      <div class="yt-img-wrap">
+        <a href="https://www.youtube.com/@%EB%B2%95%EB%AC%B4%EB%B2%95%EC%9D%B8%EB%AC%B8%ED%8F%89"
+           target="_blank" rel="noopener noreferrer">
+          <img src="유튜브.jpg" alt="법무법인 문평 유튜브 채널" class="yt-main-img" />
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONSULTATION FORM ===== -->
+  <section id="consult" class="consult-section">
+    <div class="consult-inner">
+
+      <!-- 왼쪽: 안내 -->
+      <div class="consult-left">
+        <span class="consult-tag">전화 상담 신청</span>
+        <h2 class="consult-title">법무법인 문평이<br/>함께 고민하고<br/>대응합니다</h2>
+        <div class="consult-icons">
+          <div class="consult-icon-item">
+            <div class="consult-icon-circle">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81a19.79 19.79 0 01-3.07-8.67A2 2 0 012 .18h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.09-1.09a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 14.92z"/></svg>
+            </div>
+            <span>전화상담</span>
+            <span class="consult-icon-number">02-587-0061</span>
+          </div>
+          <a href="#contact" class="consult-icon-item">
+            <div class="consult-icon-circle">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <span>오시는 길</span>
+          </a>
+        </div>
+        <p class="consult-direct-note">위의 연락처로 신청 없이 바로 상담이 가능합니다</p>
+      </div>
+
+      <!-- 오른쪽: 폼 -->
+      <form class="consult-form" id="consultForm">
+        <div class="consult-form-row">
+          <div class="consult-field">
+            <label class="consult-label" for="cName">이름</label>
+            <input class="consult-input" type="text" id="cName" placeholder="성함" />
+          </div>
+          <div class="consult-field">
+            <label class="consult-label" for="cPhone">연락처</label>
+            <input class="consult-input" type="tel" id="cPhone" placeholder="연락처" />
+          </div>
+        </div>
+        <div class="consult-field">
+          <label class="consult-label" for="cRegion">문의 지역</label>
+          <select class="consult-input consult-select" id="cRegion">
+            <option value="" disabled selected>문의 지역을 선택해 주세요</option>
+            <option>서울</option>
+            <option>경기 남부</option>
+            <option>경기 북부</option>
+            <option>인천·부천</option>
+            <option>강원</option>
+            <option>충북</option>
+            <option>대전·충남</option>
+            <option>전북</option>
+            <option>광주·전남</option>
+            <option>대구·경북</option>
+            <option>부산·울산·경남</option>
+            <option>제주도</option>
+          </select>
+        </div>
+        <div class="consult-field">
+          <label class="consult-label" for="cMsg">문의내용</label>
+          <textarea class="consult-textarea" id="cMsg" placeholder="내용을 간략히 입력해주세요" rows="4"></textarea>
+        </div>
+        <div class="consult-agree-row">
+          <input type="checkbox" id="cAgree" class="consult-checkbox" />
+          <label for="cAgree" class="consult-agree-label">개인정보 수집 및 이용에 동의합니다</label>
+          <button type="button" class="consult-detail-btn" onclick="document.getElementById('privacyModal').style.display='flex'">자세히보기</button>
+        </div>
+        <button type="submit" class="consult-submit">상담 신청하기</button>
+        <p class="consult-success" id="consultSuccess">상담 신청이 접수되었습니다. 빠른 시일 내에 연락드리겠습니다.</p>
+      </form>
+
+    </div>
+  </section>
+
+  <!-- ===== 개인정보 모달 ===== -->
+  <div id="privacyModal" class="privacy-modal-overlay" onclick="if(event.target===this)this.style.display='none'">
+    <div class="privacy-modal-box">
+      <div class="privacy-modal-header">
+        <h3>개인정보 수집 및 이용 동의</h3>
+        <button class="privacy-modal-close" onclick="document.getElementById('privacyModal').style.display='none'">&#x2715;</button>
+      </div>
+      <div class="privacy-modal-divider"></div>
+      <div class="privacy-modal-body">
+        <p class="privacy-section-title">1. 수집 항목</p>
+        <p>법무법인 문평은 고객 문의 상담 및 해결을 위해 아래와 같은 개인정보를 수집하고 있습니다.</p>
+        <p>수집 항목(필수) : 이름, 연락처, 문의 내용, 접속 로그, IP 정보, 쿠키, 브라우저 정보 등</p>
+
+        <p class="privacy-section-title">2. 이용 목적</p>
+        <p>고객 문의 내역 확인 및 답변 안내</p>
+
+        <p class="privacy-section-title">3. 보유 및 이용 기간</p>
+        <p>개인정보 수집 및 이용 목적이 달성 또는 고객 동의 철회시까지</p>
+
+        <p class="privacy-notice">※ 이용자는 위 개인정보 수집 및 이용 동의를 거부할 권리가 있습니다. 단 개인정보 수집 및 이용을 거부하실 경우, 온라인 상담 신청이 불가합니다.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== CONTACT ===== -->
+  <section id="contact" class="section-wrap">
+    <div class="section-inner">
+      <div class="section-header">
+        <span class="section-tag">Contact</span>
+        <h2 class="section-title">찾아오시는 길</h2>
+        <div class="gold-bar"></div>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info-block">
+          <h3>법무법인 문평 — 본사무소</h3>
+          <div class="contact-row">
+            <div class="contact-row-label">주소</div>
+            <p>서울시 서초구 서초대로48길 33<br/>허브원빌딩 2층<br/>(교대역 9번·14번출구 놀이터 건너편)</p>
+          </div>
+          <div class="contact-row">
+            <div class="contact-row-label">전화</div>
+            <p>02-587-0061 (김기현 대표 변호사)<br/>
+               02-591-0600 (안상원 대표 변호사)<br/>
+02-537-5005 (전병주 대표 변호사)</p>
+          </div>
+          <div class="contact-row">
+            <div class="contact-row-label">팩스</div>
+            <p>02-587-0062 &nbsp;|&nbsp; 02-591-0602</p>
+          </div>
+        </div>
+        <div>
+          <!-- 구글 지도 -->
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1882.320599337552!2d127.01112619764417!3d37.492035465260514!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x357ca168d2f6451d%3A0x75842a92ac940c92!2z67KV66y067KV7J24IOusuO2PiQ!5e0!3m2!1sko!2skr!4v1774523141187!5m2!1sko!2skr"
+            width="100%" height="360"
+            style="border:0;border-radius:4px;display:block;"
+            allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+          <p style="margin-top:14px;text-align:right;">
+            <a href="https://naver.me/G1w7bmif" target="_blank" style="color:var(--gold);font-size:16px;font-weight:600;letter-spacing:0.02em;">네이버 지도에서 보기 →</a>
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== BRANCH ===== -->
+  <section id="branch" class="section-wrap-light">
+    <div class="section-inner">
+      <div class="section-header">
+        <span class="section-tag">Branch Office</span>
+        <h2 class="section-title">분사무소</h2>
+        <div class="gold-bar"></div>
+      </div>
+      <div class="branch-grid">
+        <div class="branch-card">
+          <span class="branch-badge">Branch Office</span>
+          <h3>법무법인 문평 분사무소</h3>
+          <div class="branch-detail">
+            <div class="branch-detail-label">대표 변호사</div>
+            <p>박기성 대표 변호사</p>
+          </div>
+          <div class="branch-detail">
+            <div class="branch-detail-label">주소</div>
+            <p>서울시 마포구 양화로 127, 9층<br/>(서교동, 첨단빌딩)</p>
+          </div>
+          <div class="branch-detail">
+            <div class="branch-detail-label">전화</div>
+            <p>02-521-4594</p>
+            <p>02-521-4595</p>
+          </div>
+          <div class="branch-detail">
+            <div class="branch-detail-label">팩스</div>
+            <p>02-336-4596</p>
+          </div>
+        </div>
+        <!-- 분사무소 추가 시 아래 카드를 복사하여 사용하세요 -->
+        <!--
+        <div class="branch-card">
+          <span class="branch-badge">Branch Office 2</span>
+          <h3>제2 분사무소</h3>
+          ...
+        </div>
+        -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer id="footer">
+    <div class="footer-inner">
+      <button class="back-to-top" onclick="window.scrollTo({top:0,behavior:'smooth'})">
+        <span class="arrow">∧</span>
+        BACK TO TOP
+      </button>
+      <div class="footer-logo-area">
+        <span class="logo-hanja" style="font-size:20px;">炆坪</span>
+        <span class="logo-name" style="font-size:15px;">법무법인 문평</span>
+      </div>
+      <div class="footer-links">
+        <a href="#about">법무법인 문평</a>
+        <a href="members.html">구성원 소개</a>
+        <a href="news.html">주요 수행 사건</a>
+        <a href="#contact">찾아오시는 길</a>
+        <a href="#branch">분사무소</a>
+      </div>
+      <div class="footer-divider"></div>
+      <p class="copyright">COPYRIGHT &copy; 2017. 법무법인 문평. ALL RIGHTS RESERVED.</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+  <script src="main.js"></script>
+  <script>
+    (function () {
+      const form = document.getElementById('consultForm');
+      if (!form) return;
+
+      form.addEventListener('submit', async function (e) {
+        e.preventDefault();
+        const name    = document.getElementById('cName').value.trim();
+        const phone   = document.getElementById('cPhone').value.trim();
+        const region  = document.getElementById('cRegion') ? document.getElementById('cRegion').value || null : null;
+        const message = document.getElementById('cMsg').value.trim();
+        const agreed  = document.getElementById('cAgree').checked;
+
+        if (!name || !phone || !message) { alert('이름, 연락처, 문의내용을 모두 입력해주세요.'); return; }
+        if (!agreed) { alert('개인정보 수집 및 이용에 동의해주세요.'); return; }
+
+        const btn = form.querySelector('button[type="submit"]');
+        if (btn) { btn.disabled = true; btn.textContent = '신청 중...'; }
+
+        try {
+          const res = await fetch('/api/consult', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ name, phone, region, message })
+          });
+          if (res.ok) {
+            alert('상담 신청이 완료되었습니다. 빠른 시일 내에 연락드리겠습니다.');
+            form.reset();
+          } else {
+            alert('오류가 발생했습니다. 잠시 후 다시 시도해주세요.');
+          }
+        } catch (err) {
+          alert('네트워크 오류가 발생했습니다. 잠시 후 다시 시도해주세요.');
+        } finally {
+          if (btn) { btn.disabled = false; btn.textContent = '상담 신청하기'; }
+        }
+      });
+    })();
+  </script>
+</body>
+</html>

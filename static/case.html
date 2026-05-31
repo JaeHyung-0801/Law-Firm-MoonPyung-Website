@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>사건 상세 | 법무법인 문평</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css" />
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    /* ── 사건 상세 페이지 전용 ── */
+    .case-hero {
+      background: var(--navy);
+      padding: calc(var(--nav-h) + 56px) 32px 56px;
+      text-align: center;
+      position: relative;
+    }
+    .case-hero::after {
+      content: '';
+      position: absolute;
+      bottom: 0; left: 50%; transform: translateX(-50%);
+      width: 48px; height: 3px;
+      background: var(--gold);
+    }
+    .case-hero-filter {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 18px;
+    }
+    .case-hero h1 {
+      font-family: var(--serif);
+      font-size: clamp(20px, 3.2vw, 36px);
+      font-weight: 700;
+      color: var(--white);
+      line-height: 1.45;
+      max-width: 800px;
+      margin: 0 auto 20px;
+    }
+    .case-hero-subtitle {
+      font-size: clamp(13px, 1.5vw, 15px);
+      color: rgba(255,255,255,0.72);
+      max-width: 720px;
+      margin: 0 auto 28px;
+      line-height: 1.7;
+    }
+    .case-hero-badge {
+      display: inline-block;
+      background: var(--gold);
+      color: var(--white);
+      font-size: 13px;
+      font-weight: 600;
+      padding: 7px 22px;
+      border-radius: 40px;
+    }
+
+    /* ── 본문 영역 ── */
+    .case-body-wrap {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 64px 32px 80px;
+    }
+
+    /* 사진 갤러리 */
+    .case-gallery {
+      display: flex;
+      gap: 24px;
+      justify-content: center;
+      flex-wrap: wrap;
+      margin-bottom: 56px;
+    }
+    .case-gallery img {
+      display: block;
+      max-width: 100%;
+      height: auto;
+      border-radius: 6px;
+      box-shadow: 0 6px 28px rgba(0,0,0,0.14);
+      background: #f5f4f0;
+    }
+    .case-gallery.single img {
+      max-width: 480px;
+      width: 100%;
+    }
+    .case-gallery.double img {
+      max-width: calc(50% - 12px);
+      flex: 1 1 280px;
+    }
+
+    /* 텍스트 영역 */
+    .case-content-box {
+      background: var(--off-white);
+      border-radius: var(--radius);
+      padding: 48px 52px;
+    }
+    .case-content-kicker {
+      display: block;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 20px;
+    }
+    .case-content-box p {
+      font-size: 16px;
+      line-height: 2.1;
+      color: var(--text);
+      word-break: keep-all;
+    }
+
+    .case-result-bar {
+      margin-top: 40px;
+      background: var(--navy);
+      border-radius: var(--radius);
+      padding: 26px 32px;
+      display: flex;
+      align-items: center;
+      gap: 20px;
+    }
+    .case-result-label {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      color: var(--gold);
+      white-space: nowrap;
+      text-transform: uppercase;
+    }
+    .case-result-value {
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--white);
+      font-family: var(--serif);
+    }
+
+    .case-back-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      margin-top: 48px;
+      font-size: 14px;
+      font-weight: 500;
+      color: var(--text2);
+      text-decoration: none;
+      transition: color 0.2s;
+    }
+    .case-back-btn:hover { color: var(--gold); }
+    .case-back-btn::before { content: '←'; font-size: 16px; }
+
+    /* 로딩 / 에러 상태 */
+    .case-loading {
+      min-height: 60vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 15px;
+      color: #aaa;
+    }
+
+    @media (max-width: 768px) {
+      .case-hero { padding: calc(var(--nav-h) + 36px) 20px 40px; }
+      .case-body-wrap { padding: 40px 20px 56px; }
+      .case-content-box { padding: 32px 24px; }
+      .case-gallery.double img { max-width: 100%; }
+      .case-result-bar { flex-direction: column; align-items: flex-start; gap: 8px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ===== NAVIGATION ===== -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo-wrap">
+        <span class="logo-hanja">炆坪</span>
+        <span class="logo-name">법무법인 문평</span>
+      </a>
+      <ul class="nav-menu">
+        <li><a href="index.html#about">법무법인 문평</a></li>
+        <li><a href="members.html">구성원 소개</a></li>
+        <li><a href="news.html" class="active">주요 수행 사건</a></li>
+        <li><a href="index.html#contact">찾아오시는 길</a></li>
+        <li><a href="index.html#branch">분사무소</a></li>
+        <li><a href="index.html#consult" class="nav-blue">상담신청</a></li>
+        <li><a href="index.html#youtube" class="nav-red" style="display:inline-flex;align-items:center;gap:5px;">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+          </svg>유튜브
+        </a></li>
+      </ul>
+      <button class="nav-toggle" id="navToggle">&#9776;</button>
+    </div>
+    <ul class="nav-mobile" id="navMobile">
+      <li><a href="index.html#about">법무법인 문평</a></li>
+      <li><a href="members.html">구성원 소개</a></li>
+      <li><a href="news.html">주요 수행 사건</a></li>
+      <li><a href="index.html#contact">찾아오시는 길</a></li>
+      <li><a href="index.html#branch">분사무소</a></li>
+      <li><a href="index.html#consult">상담신청</a></li>
+      <li><a href="index.html#youtube">유튜브</a></li>
+    </ul>
+  </nav>
+
+  <!-- ===== 로딩 상태 ===== -->
+  <div id="pageLoading" class="case-loading">사건 정보를 불러오는 중...</div>
+
+  <!-- ===== 사건 헤더 (JS가 채움) ===== -->
+  <div class="case-hero" id="caseHero" style="display:none">
+    <span class="case-hero-filter" id="caseFilter">─</span>
+    <h1 id="caseTitle"></h1>
+    <p class="case-hero-subtitle" id="caseSubtitle"></p>
+    <span class="case-hero-badge" id="caseBadge"></span>
+  </div>
+
+  <!-- ===== 본문 (JS가 채움) ===== -->
+  <section style="background: var(--white);" id="caseBody" style="display:none">
+    <div class="case-body-wrap">
+      <div class="case-gallery" id="caseGallery"></div>
+
+      <div class="case-content-box">
+        <span class="case-content-kicker">사건 경위</span>
+        <p id="caseDesc"></p>
+      </div>
+
+      <div class="case-result-bar">
+        <span class="case-result-label">최종 결과</span>
+        <span class="case-result-value" id="caseResult"></span>
+      </div>
+
+      <a href="news.html" class="case-back-btn">전체 수행 사건 목록으로</a>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer id="footer">
+    <div class="footer-inner">
+      <button class="back-to-top" onclick="window.scrollTo({top:0,behavior:'smooth'})">
+        <span class="arrow">∧</span>
+        BACK TO TOP
+      </button>
+      <div class="footer-logo-area">
+        <span class="logo-hanja" style="font-size:20px;">炆坪</span>
+        <span class="logo-name"  style="font-size:15px;">법무법인 문평</span>
+      </div>
+      <div class="footer-links">
+        <a href="index.html#about">법무법인 문평</a>
+        <a href="members.html">구성원 소개</a>
+        <a href="news.html">주요 수행 사건</a>
+        <a href="index.html#contact">찾아오시는 길</a>
+        <a href="index.html#branch">분사무소</a>
+      </div>
+      <div class="footer-divider"></div>
+      <p class="copyright">COPYRIGHT &copy; 2017. 법무법인 문평. ALL RIGHTS RESERVED.</p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+  <script>
+    (async function () {
+      const params = new URLSearchParams(window.location.search);
+      const ref    = params.get('id');
+
+      if (!ref) {
+        window.location.href = 'news.html';
+        return;
+      }
+
+      try {
+        const res = await fetch('/api/cases/' + encodeURIComponent(ref));
+        if (!res.ok) {
+          window.location.href = 'news.html';
+          return;
+        }
+        const data = await res.json();
+
+        // ── 메타 ──
+        document.title = data.title + ' | 법무법인 문평';
+
+        // ── 헤더 ──
+        document.getElementById('caseFilter').textContent   = data.filter + ' · ' + data.category;
+        document.getElementById('caseTitle').textContent    = data.title;
+        document.getElementById('caseSubtitle').textContent = data.subtitle;
+        document.getElementById('caseBadge').textContent    = data.result;
+
+        // ── 본문 ──
+        document.getElementById('caseDesc').textContent   = data.description;
+        document.getElementById('caseResult').textContent = data.result;
+
+        // ── 갤러리 ──
+        const gallery  = document.getElementById('caseGallery');
+        let images = [];
+        try { images = JSON.parse(data.images || '[]'); } catch (e) { images = []; }
+
+        if (images.length > 0) {
+          gallery.classList.add(images.length === 1 ? 'single' : 'double');
+          images.forEach(function (src) {
+            const img = document.createElement('img');
+            img.src = src;
+            img.alt = data.title;
+            gallery.appendChild(img);
+          });
+        }
+
+        // ── 화면 표시 ──
+        document.getElementById('pageLoading').style.display = 'none';
+        document.getElementById('caseHero').style.display    = '';
+        document.getElementById('caseBody').style.display    = '';
+
+      } catch (e) {
+        document.getElementById('pageLoading').textContent = '사건 정보를 불러오지 못했습니다.';
+      }
+    })();
+  </script>
+</body>
+</html>
